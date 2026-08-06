@@ -22,4 +22,6 @@ zsh scripts/optimize-images.sh
 
 ## 部署到 GitHub Pages
 
-仓库已包含 `.github/workflows/deploy-pages.yml`。推送到 `main` 后，在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**，随后工作流会自动发布网站。
+仓库已包含 `.github/workflows/deploy-pages.yml`。第一次部署前，必须先在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**。随后推送到 `main`，工作流会自动发布网站。
+
+本仓库的设置入口：<https://github.com/Moreda313/Trip2Xinjiang/settings/pages>
