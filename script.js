@@ -10,7 +10,7 @@ const chapters = [
       ["sl-02.jpg", "一朵云", "wide"], ["sl-03.jpg", "湖边访客", ""],
       ["sl-04.jpg", "路向湖心", "tall"], ["sl-05.jpg", "金色湖岸", "wide tall"],
       ["sl-06.jpg", "暮色", "wide"], ["sl-07.jpg", "水边微光", ""],
-      ["sl-08.jpg", "蓝色远山", "wide"], ["sl-09.jpg", "风吹草低", ""]
+      ["sl-08.jpg", "蓝色远山", ""], ["sl-09.jpg", "风吹草低", "wide"]
     ]
   },
   {
@@ -22,7 +22,7 @@ const chapters = [
     meta: ["Guozigou Valley", "8 frames"],
     photos: [
       ["gg-01.jpg", "山的褶皱", "wide"], ["gg-02.jpg", "一株蒲公英", ""],
-      ["gg-03.jpg", "桥入群山", "wide"], ["gg-04.jpg", "峡谷之间", ""]
+      ["gg-03.jpg", "桥入群山", ""], ["gg-04.jpg", "峡谷之间", "wide"]
     ]
   },
   {
@@ -34,9 +34,11 @@ const chapters = [
     meta: ["Yizhao Highway", "38 frames"],
     photos: [
       ["yz-01.jpg", "公路的封面", "wide"], ["yz-02.jpg", "一匹马", ""],
-      ["yz-03.jpg", "山间牧场", "wide tall"], ["yz-04.jpg", "云在山腰", "tall"],
+      ["yz-04.jpg", "云在山腰", "tall"], ["yz-03.jpg", "山间牧场", "wide tall"],
       ["yz-05.jpg", "羊群与光", "wide"], ["yz-06.jpg", "云下山口", ""],
-      ["yz-07.jpg", "暮色马群", "wide"], ["yz-08.jpg", "绿色峡谷", ""]
+      ["yz-07.jpg", "暮色马群", ""], ["yz-08.jpg", "绿色峡谷", "wide"],
+      ["yz-09.jpg", "峡谷向远方", "wide"], ["yz-10.jpg", "群山长卷", ""],
+      ["yz-11.jpg", "坡上的骑手", ""], ["yz-12.jpg", "草坡的光", "wide"]
     ]
   },
   {
@@ -48,9 +50,9 @@ const chapters = [
     meta: ["Xiata · Lavender", "23 frames"],
     photos: [
       ["xt-01.jpg", "雪山与森林", "wide tall"], ["xt-02.jpg", "森林向上", "tall"],
-      ["xt-03.jpg", "紫色原野", "wide"], ["xt-04.jpg", "花田深处", ""],
+      ["xt-03.jpg", "紫色原野", ""], ["xt-04.jpg", "花田深处", "wide"],
       ["xt-05.jpg", "落日秋千", "wide"], ["xt-06.jpg", "一束天光", ""],
-      ["xt-07.jpg", "群山层叠", "wide"], ["xt-08.jpg", "日落以前", ""]
+      ["xt-07.jpg", "群山层叠", ""], ["xt-08.jpg", "日落以前", "wide"]
     ]
   },
   {
@@ -61,8 +63,8 @@ const chapters = [
     note: "最后一站，水声替代了风声。草原深处的溪流穿过云杉，旅程也在这片绿色里慢下来。",
     meta: ["Nalati Grassland", "26 frames"],
     photos: [
-      ["nt-01.jpg", "草原深处", "wide tall"], ["nt-02.jpg", "溪边骑手", "tall"],
-      ["nt-03.jpg", "一匹远马", "wide"], ["nt-04.jpg", "树下歇马", ""],
+      ["nt-01.jpg", "溪谷与云杉", "wide tall"], ["nt-02.jpg", "溪边骑手", "tall"],
+      ["nt-04.jpg", "树下歇马", ""], ["nt-03.jpg", "一匹远马", "wide"],
       ["nt-05.jpg", "云低牧场", "wide"], ["nt-06.jpg", "林间水声", ""],
       ["nt-07.jpg", "溪流入林", "tall"], ["nt-08.jpg", "向远方去", "wide tall"]
     ]

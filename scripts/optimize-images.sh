@@ -7,7 +7,7 @@ mkdir -p "$output_dir"
 
 # This directory only contains generated web copies. Clear old numbered files so
 # removed selections do not keep shipping with the site.
-generated_photos=("$output_dir"/{sl,gg,yz,xt,nt}-*.jpg(N))
+generated_photos=("$output_dir"/{sl,gg,yz,xt,nt,end}-*.jpg(N))
 (( ${#generated_photos} )) && rm -- $generated_photos
 
 typeset -A photos=(
@@ -32,6 +32,10 @@ typeset -A photos=(
   yz-06 '伊昭公路/DSCF9320_2.jpg'
   yz-07 '伊昭公路/DSCF9425_2.jpg'
   yz-08 '伊昭公路/DSCF9387_2.jpg'
+  yz-09 '伊昭公路/DSCF9321_2.jpg'
+  yz-10 '伊昭公路/DSCF9322_2.jpg'
+  yz-11 '伊昭公路/DSCF9412_2.jpg'
+  yz-12 '伊昭公路/DSCF9398_2.jpg'
   xt-01 '夏塔&薰衣草/DSCF9576_2.jpg'
   xt-02 '夏塔&薰衣草/DSCF9529_2.jpg'
   xt-03 '夏塔&薰衣草/DSCF9635_2.jpg'
@@ -40,7 +44,7 @@ typeset -A photos=(
   xt-06 '夏塔&薰衣草/DSCF9582_2.jpg'
   xt-07 '夏塔&薰衣草/DSCF9663_2.jpg'
   xt-08 '夏塔&薰衣草/DSCF9727_2.jpg'
-  nt-01 '那拉提/DSCF9972_2.jpg'
+  nt-01 '那拉提/DSCF9955_2.jpg'
   nt-02 '那拉提/DSCF9963_2.jpg'
   nt-03 '那拉提/DSCF9956_2.jpg'
   nt-04 '那拉提/DSCF9879_2.jpg'
@@ -48,6 +52,7 @@ typeset -A photos=(
   nt-06 '那拉提/DSCF9850_2.jpg'
   nt-07 '那拉提/DSCF9977_2.jpg'
   nt-08 '那拉提/DSCF9982_2.jpg'
+  end-01 '那拉提/DSCF9972_2.jpg'
 )
 
 for name source in ${(kv)photos}; do
